@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Поиск дизайнов – Админ панель</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar" id="navbar"></nav>
+<main class="container my-4">
+    <h2>Поиск и удаление дизайнов</h2>
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <input type="text" id="searchQuery" class="form-control" placeholder="Поиск по названию или артикулу...">
+        </div>
+        <div class="col-md-4">
+            <select id="categoryFilter" class="form-select"></select>
+        </div>
+        <div class="col-md-2">
+            <button id="searchBtn" class="btn btn-custom-orange w-100">Найти</button>
+        </div>
+    </div>
+    <div id="searchResults" class="row g-4"></div>
+</main>
+<script src="/js/common.js"></script>
+<script src="/js/pages/admin-search.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+:root {
+    --orange-primary: #FF8C42;
+    --orange-soft: #FFB259;
+    --cream-bg: #FFF9F0;
+    --text-dark: #4A3B2C;
+    --white: #FFFFFF;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
+    --shadow-hover: 0 8px 24px rgba(0,0,0,0.1);
+}
+body {
+    background: linear-gradient(135deg, var(--cream-bg) 0%, #ffe6d5 100%);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', system-ui;
+}
+.custom-navbar {
+    background: linear-gradient(90deg, var(--orange-primary), var(--orange-soft));
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(4px);
+}
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+.btn-custom-orange {
+    background: linear-gradient(90deg, var(--orange-primary), #e07a2e);
+    color: white;
+    border-radius: 2rem;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    transition: 0.2s;
+}
+.btn-custom-orange:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.design-card .btn-custom-orange {
+    background: transparent;
+    border: 2px solid var(--orange-primary);
+    color: var(--orange-primary);
+}
+.design-card .btn-custom-orange:hover {
+    background: var(--orange-primary);
+    color: white;
+}
+.size-btn {
+    background: white;
+    border: 1px solid #ddd;
+    transition: 0.2s;
+}
+.size-btn.active, .size-btn:hover {
+    background: var(--orange-primary);
+    color: white;
+    border-color: var(--orange-primary);
+}
